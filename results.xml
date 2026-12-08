@@ -1,0 +1,431 @@
+<testsuites id="" name="" tests="6" failures="0" skipped="0" errors="5" time="77.126959">
+<testsuite name="handleE2EscenarioWithEnvironment.spec.js" timestamp="2026-12-05T23:53:34.570Z" hostname="chromium" tests="1" failures="0" skipped="0" time="19.169" errors="1">
+<testcase name="handle e2e scenario" classname="handleE2EscenarioWithEnvironment.spec.js" time="19.169">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-chromium-retry1\video.webm]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-chromium-retry1\error-context.md]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-chromium-retry1\trace.zip]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-chromium-retry2\error-context.md]]
+]]>
+</system-out>
+<error message="page.goto: net::ERR_NAME_NOT_RESOLVED at http://saucedemo/" type="Error">
+<![CDATA[  [chromium] › handleE2EscenarioWithEnvironment.spec.js:2:1 › handle e2e scenario ──────────────────
+
+    Error: page.goto: net::ERR_NAME_NOT_RESOLVED at http://saucedemo/
+    Call log:
+      - navigating to "http://saucedemo/", waiting until "load"
+
+
+      1 | import{test,expect} from '@playwright/test';
+      2 | test('handle e2e scenario',async({page}) => {
+    > 3 |     await page.goto('/'); // goto url
+        |                ^
+      4 |     // filling the username and password and clicking on login button
+      5 |     await page.locator('#user-name').fill('standard_user');
+      6 |     await page.locator('#password').fill('secret_sauce');
+        at C:\Users\venka\playwright-js\tests\handleE2EscenarioWithEnvironment.spec.js:3:16
+
+    Error Context: ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-chromium\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: page.goto: net::ERR_NAME_NOT_RESOLVED at http://saucedemo/
+    Call log:
+      - navigating to "http://saucedemo/", waiting until "load"
+
+
+      1 | import{test,expect} from '@playwright/test';
+      2 | test('handle e2e scenario',async({page}) => {
+    > 3 |     await page.goto('/'); // goto url
+        |                ^
+      4 |     // filling the username and password and clicking on login button
+      5 |     await page.locator('#user-name').fill('standard_user');
+      6 |     await page.locator('#password').fill('secret_sauce');
+        at C:\Users\venka\playwright-js\tests\handleE2EscenarioWithEnvironment.spec.js:3:16
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-chromium-retry1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-chromium-retry1\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-chromium-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-chromium-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: page.goto: net::ERR_NAME_NOT_RESOLVED at http://saucedemo/
+    Call log:
+      - navigating to "http://saucedemo/", waiting until "load"
+
+
+      1 | import{test,expect} from '@playwright/test';
+      2 | test('handle e2e scenario',async({page}) => {
+    > 3 |     await page.goto('/'); // goto url
+        |                ^
+      4 |     // filling the username and password and clicking on login button
+      5 |     await page.locator('#user-name').fill('standard_user');
+      6 |     await page.locator('#password').fill('secret_sauce');
+        at C:\Users\venka\playwright-js\tests\handleE2EscenarioWithEnvironment.spec.js:3:16
+
+    Error Context: ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-chromium-retry2\error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="handleE2EscenarioWithEnvironment.spec.js" timestamp="2026-12-05T23:53:34.570Z" hostname="dev" tests="1" failures="0" skipped="0" time="9.685" errors="0">
+<testcase name="handle e2e scenario" classname="handleE2EscenarioWithEnvironment.spec.js" time="9.685">
+</testcase>
+</testsuite>
+<testsuite name="handleE2EscenarioWithEnvironment.spec.js" timestamp="2026-12-05T23:53:34.570Z" hostname="firefox" tests="1" failures="0" skipped="0" time="47.354" errors="1">
+<testcase name="handle e2e scenario" classname="handleE2EscenarioWithEnvironment.spec.js" time="47.354">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-firefox\error-context.md]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-firefox-retry1\video.webm]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-firefox-retry1\error-context.md]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-firefox-retry1\trace.zip]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-firefox-retry2\error-context.md]]
+]]>
+</system-out>
+<error message="page.goto: NS_ERROR_UNKNOWN_HOST" type="Error">
+<![CDATA[  [firefox] › handleE2EscenarioWithEnvironment.spec.js:2:1 › handle e2e scenario ───────────────────
+
+    Error: page.goto: NS_ERROR_UNKNOWN_HOST
+    Call log:
+      - navigating to "http://saucedemo/", waiting until "load"
+
+
+      1 | import{test,expect} from '@playwright/test';
+      2 | test('handle e2e scenario',async({page}) => {
+    > 3 |     await page.goto('/'); // goto url
+        |                ^
+      4 |     // filling the username and password and clicking on login button
+      5 |     await page.locator('#user-name').fill('standard_user');
+      6 |     await page.locator('#password').fill('secret_sauce');
+        at C:\Users\venka\playwright-js\tests\handleE2EscenarioWithEnvironment.spec.js:3:16
+
+    Error Context: ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-firefox\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: page.goto: NS_ERROR_UNKNOWN_HOST
+    Call log:
+      - navigating to "http://saucedemo/", waiting until "load"
+
+
+      1 | import{test,expect} from '@playwright/test';
+      2 | test('handle e2e scenario',async({page}) => {
+    > 3 |     await page.goto('/'); // goto url
+        |                ^
+      4 |     // filling the username and password and clicking on login button
+      5 |     await page.locator('#user-name').fill('standard_user');
+      6 |     await page.locator('#password').fill('secret_sauce');
+        at C:\Users\venka\playwright-js\tests\handleE2EscenarioWithEnvironment.spec.js:3:16
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-firefox-retry1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-firefox-retry1\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-firefox-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-firefox-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: page.goto: NS_ERROR_UNKNOWN_HOST
+    Call log:
+      - navigating to "http://saucedemo/", waiting until "load"
+
+
+      1 | import{test,expect} from '@playwright/test';
+      2 | test('handle e2e scenario',async({page}) => {
+    > 3 |     await page.goto('/'); // goto url
+        |                ^
+      4 |     // filling the username and password and clicking on login button
+      5 |     await page.locator('#user-name').fill('standard_user');
+      6 |     await page.locator('#password').fill('secret_sauce');
+        at C:\Users\venka\playwright-js\tests\handleE2EscenarioWithEnvironment.spec.js:3:16
+
+    Error Context: ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-firefox-retry2\error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="handleE2EscenarioWithEnvironment.spec.js" timestamp="2026-12-05T23:53:34.570Z" hostname="webkit" tests="1" failures="0" skipped="0" time="19.854" errors="1">
+<testcase name="handle e2e scenario" classname="handleE2EscenarioWithEnvironment.spec.js" time="19.854">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-webkit\error-context.md]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-webkit-retry1\video.webm]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-webkit-retry1\error-context.md]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-webkit-retry1\trace.zip]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-webkit-retry2\error-context.md]]
+]]>
+</system-out>
+<error message="page.goto: Could not resolve hostname" type="Error">
+<![CDATA[  [webkit] › handleE2EscenarioWithEnvironment.spec.js:2:1 › handle e2e scenario ────────────────────
+
+    Error: page.goto: Could not resolve hostname
+    Call log:
+      - navigating to "http://saucedemo/", waiting until "load"
+
+
+      1 | import{test,expect} from '@playwright/test';
+      2 | test('handle e2e scenario',async({page}) => {
+    > 3 |     await page.goto('/'); // goto url
+        |                ^
+      4 |     // filling the username and password and clicking on login button
+      5 |     await page.locator('#user-name').fill('standard_user');
+      6 |     await page.locator('#password').fill('secret_sauce');
+        at C:\Users\venka\playwright-js\tests\handleE2EscenarioWithEnvironment.spec.js:3:16
+
+    Error Context: ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-webkit\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: page.goto: Could not resolve hostname
+    Call log:
+      - navigating to "http://saucedemo/", waiting until "load"
+
+
+      1 | import{test,expect} from '@playwright/test';
+      2 | test('handle e2e scenario',async({page}) => {
+    > 3 |     await page.goto('/'); // goto url
+        |                ^
+      4 |     // filling the username and password and clicking on login button
+      5 |     await page.locator('#user-name').fill('standard_user');
+      6 |     await page.locator('#password').fill('secret_sauce');
+        at C:\Users\venka\playwright-js\tests\handleE2EscenarioWithEnvironment.spec.js:3:16
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-webkit-retry1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-webkit-retry1\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-webkit-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-webkit-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: page.goto: Could not resolve hostname
+    Call log:
+      - navigating to "http://saucedemo/", waiting until "load"
+
+
+      1 | import{test,expect} from '@playwright/test';
+      2 | test('handle e2e scenario',async({page}) => {
+    > 3 |     await page.goto('/'); // goto url
+        |                ^
+      4 |     // filling the username and password and clicking on login button
+      5 |     await page.locator('#user-name').fill('standard_user');
+      6 |     await page.locator('#password').fill('secret_sauce');
+        at C:\Users\venka\playwright-js\tests\handleE2EscenarioWithEnvironment.spec.js:3:16
+
+    Error Context: ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-webkit-retry2\error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="handleE2EscenarioWithEnvironment.spec.js" timestamp="2026-12-05T23:53:34.570Z" hostname="deepthi123" tests="1" failures="0" skipped="0" time="19.679" errors="1">
+<testcase name="handle e2e scenario" classname="handleE2EscenarioWithEnvironment.spec.js" time="19.679">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-deepthi123\error-context.md]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-deepthi123-retry1\video.webm]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-deepthi123-retry1\error-context.md]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-deepthi123-retry1\trace.zip]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-deepthi123-retry2\error-context.md]]
+]]>
+</system-out>
+<error message="page.goto: net::ERR_NAME_NOT_RESOLVED at http://saucedemo/" type="Error">
+<![CDATA[  [deepthi123] › handleE2EscenarioWithEnvironment.spec.js:2:1 › handle e2e scenario ────────────────
+
+    Error: page.goto: net::ERR_NAME_NOT_RESOLVED at http://saucedemo/
+    Call log:
+      - navigating to "http://saucedemo/", waiting until "load"
+
+
+      1 | import{test,expect} from '@playwright/test';
+      2 | test('handle e2e scenario',async({page}) => {
+    > 3 |     await page.goto('/'); // goto url
+        |                ^
+      4 |     // filling the username and password and clicking on login button
+      5 |     await page.locator('#user-name').fill('standard_user');
+      6 |     await page.locator('#password').fill('secret_sauce');
+        at C:\Users\venka\playwright-js\tests\handleE2EscenarioWithEnvironment.spec.js:3:16
+
+    Error Context: ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-deepthi123\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: page.goto: net::ERR_NAME_NOT_RESOLVED at http://saucedemo/
+    Call log:
+      - navigating to "http://saucedemo/", waiting until "load"
+
+
+      1 | import{test,expect} from '@playwright/test';
+      2 | test('handle e2e scenario',async({page}) => {
+    > 3 |     await page.goto('/'); // goto url
+        |                ^
+      4 |     // filling the username and password and clicking on login button
+      5 |     await page.locator('#user-name').fill('standard_user');
+      6 |     await page.locator('#password').fill('secret_sauce');
+        at C:\Users\venka\playwright-js\tests\handleE2EscenarioWithEnvironment.spec.js:3:16
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-deepthi123-retry1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-deepthi123-retry1\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-deepthi123-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-deepthi123-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: page.goto: net::ERR_NAME_NOT_RESOLVED at http://saucedemo/
+    Call log:
+      - navigating to "http://saucedemo/", waiting until "load"
+
+
+      1 | import{test,expect} from '@playwright/test';
+      2 | test('handle e2e scenario',async({page}) => {
+    > 3 |     await page.goto('/'); // goto url
+        |                ^
+      4 |     // filling the username and password and clicking on login button
+      5 |     await page.locator('#user-name').fill('standard_user');
+      6 |     await page.locator('#password').fill('secret_sauce');
+        at C:\Users\venka\playwright-js\tests\handleE2EscenarioWithEnvironment.spec.js:3:16
+
+    Error Context: ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-deepthi123-retry2\error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="handleE2EscenarioWithEnvironment.spec.js" timestamp="2026-12-05T23:53:34.570Z" hostname="safari" tests="1" failures="0" skipped="0" time="22.273" errors="1">
+<testcase name="handle e2e scenario" classname="handleE2EscenarioWithEnvironment.spec.js" time="22.273">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-safari\error-context.md]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-safari-retry1\video.webm]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-safari-retry1\error-context.md]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-safari-retry1\trace.zip]]
+
+[[ATTACHMENT|test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-safari-retry2\error-context.md]]
+]]>
+</system-out>
+<error message="page.goto: Could not resolve hostname" type="Error">
+<![CDATA[  [safari] › handleE2EscenarioWithEnvironment.spec.js:2:1 › handle e2e scenario ────────────────────
+
+    Error: page.goto: Could not resolve hostname
+    Call log:
+      - navigating to "http://saucedemo/", waiting until "load"
+
+
+      1 | import{test,expect} from '@playwright/test';
+      2 | test('handle e2e scenario',async({page}) => {
+    > 3 |     await page.goto('/'); // goto url
+        |                ^
+      4 |     // filling the username and password and clicking on login button
+      5 |     await page.locator('#user-name').fill('standard_user');
+      6 |     await page.locator('#password').fill('secret_sauce');
+        at C:\Users\venka\playwright-js\tests\handleE2EscenarioWithEnvironment.spec.js:3:16
+
+    Error Context: ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-safari\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: page.goto: Could not resolve hostname
+    Call log:
+      - navigating to "http://saucedemo/", waiting until "load"
+
+
+      1 | import{test,expect} from '@playwright/test';
+      2 | test('handle e2e scenario',async({page}) => {
+    > 3 |     await page.goto('/'); // goto url
+        |                ^
+      4 |     // filling the username and password and clicking on login button
+      5 |     await page.locator('#user-name').fill('standard_user');
+      6 |     await page.locator('#password').fill('secret_sauce');
+        at C:\Users\venka\playwright-js\tests\handleE2EscenarioWithEnvironment.spec.js:3:16
+
+    attachment #1: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-safari-retry1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-safari-retry1\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-safari-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-safari-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: page.goto: Could not resolve hostname
+    Call log:
+      - navigating to "http://saucedemo/", waiting until "load"
+
+
+      1 | import{test,expect} from '@playwright/test';
+      2 | test('handle e2e scenario',async({page}) => {
+    > 3 |     await page.goto('/'); // goto url
+        |                ^
+      4 |     // filling the username and password and clicking on login button
+      5 |     await page.locator('#user-name').fill('standard_user');
+      6 |     await page.locator('#password').fill('secret_sauce');
+        at C:\Users\venka\playwright-js\tests\handleE2EscenarioWithEnvironment.spec.js:3:16
+
+    Error Context: ..\test-results\handleE2EscenarioWithEnvironment-handle-e2e-scenario-safari-retry2\error-context.md
+]]>
+</error>
+</testcase>
+</testsuite>
+</testsuites>
