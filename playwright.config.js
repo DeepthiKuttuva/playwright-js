@@ -14,8 +14,8 @@ dotenv.config({ path: path.resolve(__dirname, '.env') });
  */
 export default defineConfig({
   //testDir: './tests/examples',//This configuration sets the directory where Playwright will look for test files. In this case, it is set to './tests/examples', which means that Playwright will search for test files in the 'examples' folder located inside the 'tests' directory. You can change this path to point to a different directory if your test files are located elsewhere.
-//  testDir: './tests', //for other tests
-  testDir: './testCases', //for page object tests
+  testDir: './tests', //for other tests
+  //testDir: './testCases', //for page object tests
   /* Run tests in files in parallel */
   fullyParallel: true,// here execution 
   /* Fail the build on CI if you accidentally left test.only in the source code. */
